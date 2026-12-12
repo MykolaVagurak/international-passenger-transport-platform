@@ -1,0 +1,2625 @@
+{
+  "users": [
+    {
+      "id": "user-passenger-1",
+      "name": "Олена Коваленко",
+      "email": "olena.kovalenko@example.com",
+      "phone": "+380671234567",
+      "role": "passenger"
+    },
+    {
+      "id": "user-passenger-2",
+      "name": "Андрій Мельник",
+      "email": "andrii.melnyk@example.com",
+      "phone": "+380509876543",
+      "role": "passenger"
+    },
+    {
+      "id": "user-dispatcher-1",
+      "name": "Ірина Савченко",
+      "email": "dispatcher@euroline-transit.ua",
+      "phone": "+380442223344",
+      "role": "dispatcher"
+    },
+    {
+      "id": "user-driver-1",
+      "name": "Віктор Бондар",
+      "email": "v.bondar@euroline-transit.ua",
+      "phone": "+380631112233",
+      "role": "driver"
+    },
+    {
+      "id": "user-driver-2",
+      "name": "Сергій Ткаченко",
+      "email": "s.tkachenko@euroline-transit.ua",
+      "phone": "+380634445566",
+      "role": "driver"
+    }
+  ],
+  "routes": [
+    {
+      "id": "route-kyiv-berlin",
+      "code": "INT-UA-DE-01",
+      "name": "Київ — Львів — Варшава — Познань — Берлін",
+      "currency": "EUR",
+      "active": true,
+      "createdAt": "2026-12-09T14:00:00.000Z",
+      "stops": [
+        {
+          "index": 0,
+          "city": "Київ",
+          "country": "UA",
+          "station": "АС Київ (Центральний ж/д вокзал)",
+          "offsetMinutes": 0,
+          "priceFromStart": 0
+        },
+        {
+          "index": 1,
+          "city": "Львів",
+          "country": "UA",
+          "station": "Автовокзал «Стрийський»",
+          "offsetMinutes": 420,
+          "priceFromStart": 20
+        },
+        {
+          "index": 2,
+          "city": "Варшава",
+          "country": "PL",
+          "station": "Dworzec Autobusowy Warszawa Zachodnia",
+          "offsetMinutes": 840,
+          "priceFromStart": 50
+        },
+        {
+          "index": 3,
+          "city": "Познань",
+          "country": "PL",
+          "station": "Dworzec Główny Poznań",
+          "offsetMinutes": 1080,
+          "priceFromStart": 70
+        },
+        {
+          "index": 4,
+          "city": "Берлін",
+          "country": "DE",
+          "station": "ZOB Berlin (Masurenallee)",
+          "offsetMinutes": 1320,
+          "priceFromStart": 95
+        }
+      ]
+    },
+    {
+      "id": "route-lviv-vienna",
+      "code": "INT-UA-AT-02",
+      "name": "Львів — Краків — Острава — Брно — Відень",
+      "currency": "EUR",
+      "active": true,
+      "createdAt": "2026-12-10T02:00:00.000Z",
+      "stops": [
+        {
+          "index": 0,
+          "city": "Львів",
+          "country": "UA",
+          "station": "Автовокзал «Стрийський»",
+          "offsetMinutes": 0,
+          "priceFromStart": 0
+        },
+        {
+          "index": 1,
+          "city": "Краків",
+          "country": "PL",
+          "station": "MDA Kraków (Bosacka 18)",
+          "offsetMinutes": 360,
+          "priceFromStart": 25
+        },
+        {
+          "index": 2,
+          "city": "Острава",
+          "country": "CZ",
+          "station": "ÚAN Ostrava",
+          "offsetMinutes": 510,
+          "priceFromStart": 40
+        },
+        {
+          "index": 3,
+          "city": "Брно",
+          "country": "CZ",
+          "station": "Autobusové nádraží Zvonařka",
+          "offsetMinutes": 660,
+          "priceFromStart": 55
+        },
+        {
+          "index": 4,
+          "city": "Відень",
+          "country": "AT",
+          "station": "Vienna International Busterminal (VIB Erdberg)",
+          "offsetMinutes": 780,
+          "priceFromStart": 75
+        }
+      ]
+    },
+    {
+      "id": "route-odesa-sofia",
+      "code": "INT-UA-BG-03",
+      "name": "Одеса — Кишинів — Бухарест — Софія",
+      "currency": "EUR",
+      "active": true,
+      "createdAt": "2026-12-10T14:00:00.000Z",
+      "stops": [
+        {
+          "index": 0,
+          "city": "Одеса",
+          "country": "UA",
+          "station": "Центральний автовокзал Одеса",
+          "offsetMinutes": 0,
+          "priceFromStart": 0
+        },
+        {
+          "index": 1,
+          "city": "Кишинів",
+          "country": "MD",
+          "station": "Gara Auto Nord Chișinău",
+          "offsetMinutes": 270,
+          "priceFromStart": 22
+        },
+        {
+          "index": 2,
+          "city": "Бухарест",
+          "country": "RO",
+          "station": "Autogara Filaret București",
+          "offsetMinutes": 720,
+          "priceFromStart": 55
+        },
+        {
+          "index": 3,
+          "city": "Софія",
+          "country": "BG",
+          "station": "Central Bus Station Sofia",
+          "offsetMinutes": 1080,
+          "priceFromStart": 85
+        }
+      ]
+    },
+    {
+      "id": "route-lviv-krakow-minibus",
+      "code": "INT-MB-PL-04",
+      "name": "Львів — Перемишль — Жешув — Краків (8+1 Express)",
+      "currency": "EUR",
+      "active": true,
+      "createdAt": "2026-12-11T02:00:00.000Z",
+      "stops": [
+        {
+          "index": 0,
+          "city": "Львів",
+          "country": "UA",
+          "station": "Головний залізничний вокзал (пл. Двірцева)",
+          "offsetMinutes": 0,
+          "priceFromStart": 0
+        },
+        {
+          "index": 1,
+          "city": "Перемишль",
+          "country": "PL",
+          "station": "Dworzec PKP Przemyśl Główny",
+          "offsetMinutes": 150,
+          "priceFromStart": 18
+        },
+        {
+          "index": 2,
+          "city": "Жешув",
+          "country": "PL",
+          "station": "Rzeszów Główny / Аеропорт Ясьонка",
+          "offsetMinutes": 240,
+          "priceFromStart": 28
+        },
+        {
+          "index": 3,
+          "city": "Краків",
+          "country": "PL",
+          "station": "MDA Kraków / Аеропорт Баліце",
+          "offsetMinutes": 360,
+          "priceFromStart": 42
+        }
+      ]
+    },
+    {
+      "id": "route-lviv-warsaw-minibus",
+      "code": "INT-MB-PL-05",
+      "name": "Львів — Люблін — Варшава (8+1 Comfort)",
+      "currency": "EUR",
+      "active": true,
+      "createdAt": "2026-12-11T08:00:00.000Z",
+      "stops": [
+        {
+          "index": 0,
+          "city": "Львів",
+          "country": "UA",
+          "station": "Автовокзал «Стрийський»",
+          "offsetMinutes": 0,
+          "priceFromStart": 0
+        },
+        {
+          "index": 1,
+          "city": "Люблін",
+          "country": "PL",
+          "station": "Dworzec Metropolitalny Lublin",
+          "offsetMinutes": 270,
+          "priceFromStart": 26
+        },
+        {
+          "index": 2,
+          "city": "Варшава",
+          "country": "PL",
+          "station": "Warszawa Zachodnia / Аеропорт Шопена",
+          "offsetMinutes": 420,
+          "priceFromStart": 45
+        }
+      ]
+    }
+  ],
+  "trips": [
+    {
+      "id": "trip-kyiv-berlin-1",
+      "routeId": "route-kyiv-berlin",
+      "driverId": "user-driver-1",
+      "vehicleType": "coach",
+      "busModel": "Setra S 516 HD",
+      "busPlate": "AA 7742 KX",
+      "amenities": [
+        "wifi",
+        "ac",
+        "usb",
+        "reclining",
+        "luggage",
+        "table"
+      ],
+      "departureTime": "2026-12-12T17:00:00.000Z",
+      "status": "boarding",
+      "currentStopIndex": 0,
+      "seatLayout": {
+        "rows": 10,
+        "cols": 5,
+        "cabinTheme": "classic",
+        "seatStyle": "standard",
+        "seatColor": "navy",
+        "seatFeatures": [
+          "recline",
+          "usb_c"
+        ],
+        "cells": [
+          {
+            "row": 1,
+            "col": 1,
+            "type": "seat",
+            "seatNumber": 1,
+            "position": "window",
+            "extraLegroom": true,
+            "disabled": false
+          },
+          {
+            "row": 1,
+            "col": 2,
+            "type": "seat",
+            "seatNumber": 2,
+            "position": "aisle",
+            "extraLegroom": true,
+            "disabled": false
+          },
+          {
+            "row": 1,
+            "col": 3,
+            "type": "aisle",
+            "label": "Прохід"
+          },
+          {
+            "row": 1,
+            "col": 4,
+            "type": "seat",
+            "seatNumber": 3,
+            "position": "aisle",
+            "extraLegroom": true,
+            "disabled": false
+          },
+          {
+            "row": 1,
+            "col": 5,
+            "type": "door",
+            "label": "Вхід"
+          },
+          {
+            "row": 2,
+            "col": 1,
+            "type": "seat",
+            "seatNumber": 4,
+            "position": "window",
+            "extraLegroom": false,
+            "disabled": false
+          },
+          {
+            "row": 2,
+            "col": 2,
+            "type": "seat",
+            "seatNumber": 5,
+            "position": "aisle",
+            "extraLegroom": false,
+            "disabled": false
+          },
+          {
+            "row": 2,
+            "col": 3,
+            "type": "aisle",
+            "label": "Прохід"
+          },
+          {
+            "row": 2,
+            "col": 4,
+            "type": "seat",
+            "seatNumber": 6,
+            "position": "aisle",
+            "extraLegroom": false,
+            "disabled": false
+          },
+          {
+            "row": 2,
+            "col": 5,
+            "type": "seat",
+            "seatNumber": 7,
+            "position": "window",
+            "extraLegroom": false,
+            "disabled": false
+          },
+          {
+            "row": 3,
+            "col": 1,
+            "type": "seat",
+            "seatNumber": 8,
+            "position": "window",
+            "extraLegroom": false,
+            "disabled": false
+          },
+          {
+            "row": 3,
+            "col": 2,
+            "type": "seat",
+            "seatNumber": 9,
+            "position": "aisle",
+            "extraLegroom": false,
+            "disabled": false
+          },
+          {
+            "row": 3,
+            "col": 3,
+            "type": "aisle",
+            "label": "Прохід"
+          },
+          {
+            "row": 3,
+            "col": 4,
+            "type": "seat",
+            "seatNumber": 10,
+            "position": "aisle",
+            "extraLegroom": false,
+            "disabled": false
+          },
+          {
+            "row": 3,
+            "col": 5,
+            "type": "seat",
+            "seatNumber": 11,
+            "position": "window",
+            "extraLegroom": false,
+            "disabled": false
+          },
+          {
+            "row": 4,
+            "col": 1,
+            "type": "seat",
+            "seatNumber": 12,
+            "position": "window",
+            "extraLegroom": false,
+            "disabled": false
+          },
+          {
+            "row": 4,
+            "col": 2,
+            "type": "seat",
+            "seatNumber": 13,
+            "position": "aisle",
+            "extraLegroom": false,
+            "disabled": false
+          },
+          {
+            "row": 4,
+            "col": 3,
+            "type": "aisle",
+            "label": "Прохід"
+          },
+          {
+            "row": 4,
+            "col": 4,
+            "type": "seat",
+            "seatNumber": 14,
+            "position": "aisle",
+            "extraLegroom": false,
+            "disabled": true,
+            "disabledReason": "Несправний механізм відкидання спинки"
+          },
+          {
+            "row": 4,
+            "col": 5,
+            "type": "seat",
+            "seatNumber": 15,
+            "position": "window",
+            "extraLegroom": false,
+            "disabled": false
+          },
+          {
+            "row": 5,
+            "col": 1,
+            "type": "seat",
+            "seatNumber": 16,
+            "position": "window",
+            "extraLegroom": false,
+            "disabled": false
+          },
+          {
+            "row": 5,
+            "col": 2,
+            "type": "seat",
+            "seatNumber": 17,
+            "position": "aisle",
+            "extraLegroom": false,
+            "disabled": false
+          },
+          {
+            "row": 5,
+            "col": 3,
+            "type": "aisle",
+            "label": "Прохід"
+          },
+          {
+            "row": 5,
+            "col": 4,
+            "type": "table",
+            "label": "Столик"
+          },
+          {
+            "row": 5,
+            "col": 5,
+            "type": "table",
+            "label": "Столик"
+          },
+          {
+            "row": 6,
+            "col": 1,
+            "type": "seat",
+            "seatNumber": 18,
+            "position": "window",
+            "extraLegroom": true,
+            "disabled": false
+          },
+          {
+            "row": 6,
+            "col": 2,
+            "type": "seat",
+            "seatNumber": 19,
+            "position": "aisle",
+            "extraLegroom": true,
+            "disabled": false
+          },
+          {
+            "row": 6,
+            "col": 3,
+            "type": "aisle",
+            "label": "Прохід"
+          },
+          {
+            "row": 6,
+            "col": 4,
+            "type": "seat",
+            "seatNumber": 20,
+            "position": "aisle",
+            "extraLegroom": true,
+            "disabled": false
+          },
+          {
+            "row": 6,
+            "col": 5,
+            "type": "wc",
+            "label": "WC"
+          },
+          {
+            "row": 7,
+            "col": 1,
+            "type": "seat",
+            "seatNumber": 21,
+            "position": "window",
+            "extraLegroom": false,
+            "disabled": false
+          },
+          {
+            "row": 7,
+            "col": 2,
+            "type": "seat",
+            "seatNumber": 22,
+            "position": "aisle",
+            "extraLegroom": false,
+            "disabled": false
+          },
+          {
+            "row": 7,
+            "col": 3,
+            "type": "aisle",
+            "label": "Прохід"
+          },
+          {
+            "row": 7,
+            "col": 4,
+            "type": "seat",
+            "seatNumber": 23,
+            "position": "aisle",
+            "extraLegroom": false,
+            "disabled": false
+          },
+          {
+            "row": 7,
+            "col": 5,
+            "type": "seat",
+            "seatNumber": 24,
+            "position": "window",
+            "extraLegroom": false,
+            "disabled": false
+          },
+          {
+            "row": 8,
+            "col": 1,
+            "type": "seat",
+            "seatNumber": 25,
+            "position": "window",
+            "extraLegroom": false,
+            "disabled": false
+          },
+          {
+            "row": 8,
+            "col": 2,
+            "type": "seat",
+            "seatNumber": 26,
+            "position": "aisle",
+            "extraLegroom": false,
+            "disabled": false
+          },
+          {
+            "row": 8,
+            "col": 3,
+            "type": "aisle",
+            "label": "Прохід"
+          },
+          {
+            "row": 8,
+            "col": 4,
+            "type": "seat",
+            "seatNumber": 27,
+            "position": "aisle",
+            "extraLegroom": false,
+            "disabled": false
+          },
+          {
+            "row": 8,
+            "col": 5,
+            "type": "seat",
+            "seatNumber": 28,
+            "position": "window",
+            "extraLegroom": false,
+            "disabled": false
+          },
+          {
+            "row": 9,
+            "col": 1,
+            "type": "seat",
+            "seatNumber": 29,
+            "position": "window",
+            "extraLegroom": false,
+            "disabled": false
+          },
+          {
+            "row": 9,
+            "col": 2,
+            "type": "seat",
+            "seatNumber": 30,
+            "position": "aisle",
+            "extraLegroom": false,
+            "disabled": false
+          },
+          {
+            "row": 9,
+            "col": 3,
+            "type": "aisle",
+            "label": "Прохід"
+          },
+          {
+            "row": 9,
+            "col": 4,
+            "type": "seat",
+            "seatNumber": 31,
+            "position": "aisle",
+            "extraLegroom": false,
+            "disabled": false
+          },
+          {
+            "row": 9,
+            "col": 5,
+            "type": "seat",
+            "seatNumber": 32,
+            "position": "window",
+            "extraLegroom": false,
+            "disabled": false
+          },
+          {
+            "row": 10,
+            "col": 1,
+            "type": "seat",
+            "seatNumber": 33,
+            "position": "window",
+            "extraLegroom": false,
+            "disabled": false
+          },
+          {
+            "row": 10,
+            "col": 2,
+            "type": "seat",
+            "seatNumber": 34,
+            "position": "aisle",
+            "extraLegroom": false,
+            "disabled": false
+          },
+          {
+            "row": 10,
+            "col": 3,
+            "type": "aisle",
+            "label": "Прохід"
+          },
+          {
+            "row": 10,
+            "col": 4,
+            "type": "luggage",
+            "label": "Багаж"
+          },
+          {
+            "row": 10,
+            "col": 5,
+            "type": "luggage",
+            "label": "Багаж"
+          }
+        ]
+      }
+    },
+    {
+      "id": "trip-sprinter-lviv-krakow-1",
+      "routeId": "route-lviv-krakow-minibus",
+      "driverId": "user-driver-2",
+      "vehicleType": "minibus_8plus1",
+      "busModel": "Mercedes-Benz Sprinter 319 VIP (8+1)",
+      "busPlate": "BC 8801 VIP",
+      "amenities": [
+        "wifi",
+        "ac",
+        "usb",
+        "reclining",
+        "luggage",
+        "table"
+      ],
+      "departureTime": "2026-12-12T19:00:00.000Z",
+      "status": "scheduled",
+      "currentStopIndex": 0,
+      "seatLayout": {
+        "rows": 6,
+        "cols": 3,
+        "cabinTheme": "vip_dark",
+        "seatStyle": "futuristic_3d",
+        "seatColor": "cognac",
+        "seatFeatures": [
+          "heating",
+          "massage",
+          "footrest",
+          "recline",
+          "usb_c"
+        ],
+        "cells": [
+          {
+            "row": 1,
+            "col": 1,
+            "type": "driver",
+            "label": "Водій"
+          },
+          {
+            "row": 1,
+            "col": 2,
+            "type": "empty"
+          },
+          {
+            "row": 1,
+            "col": 3,
+            "type": "seat",
+            "seatNumber": 1,
+            "position": "window",
+            "extraLegroom": true,
+            "disabled": false,
+            "seatFeatures": [
+              "heating",
+              "massage",
+              "ventilation",
+              "footrest",
+              "recline",
+              "usb_c"
+            ]
+          },
+          {
+            "row": 2,
+            "col": 1,
+            "type": "seat",
+            "seatNumber": 2,
+            "position": "window",
+            "extraLegroom": true,
+            "disabled": false,
+            "seatFeatures": [
+              "heating",
+              "massage",
+              "ventilation",
+              "footrest",
+              "recline",
+              "usb_c"
+            ]
+          },
+          {
+            "row": 2,
+            "col": 2,
+            "type": "aisle",
+            "label": "Прохід"
+          },
+          {
+            "row": 2,
+            "col": 3,
+            "type": "door",
+            "label": "Зсувні двері"
+          },
+          {
+            "row": 3,
+            "col": 1,
+            "type": "table",
+            "label": "Столик"
+          },
+          {
+            "row": 3,
+            "col": 2,
+            "type": "aisle",
+            "label": "Прохід"
+          },
+          {
+            "row": 3,
+            "col": 3,
+            "type": "seat",
+            "seatNumber": 3,
+            "position": "window",
+            "extraLegroom": false,
+            "disabled": false,
+            "seatFeatures": [
+              "heating",
+              "massage",
+              "ventilation",
+              "footrest",
+              "recline",
+              "usb_c"
+            ]
+          },
+          {
+            "row": 4,
+            "col": 1,
+            "type": "seat",
+            "seatNumber": 4,
+            "position": "window",
+            "extraLegroom": false,
+            "disabled": false,
+            "seatFeatures": [
+              "heating",
+              "massage",
+              "footrest",
+              "recline",
+              "usb_c"
+            ]
+          },
+          {
+            "row": 4,
+            "col": 2,
+            "type": "aisle",
+            "label": "Прохід"
+          },
+          {
+            "row": 4,
+            "col": 3,
+            "type": "seat",
+            "seatNumber": 5,
+            "position": "window",
+            "extraLegroom": false,
+            "disabled": false,
+            "seatFeatures": [
+              "heating",
+              "massage",
+              "footrest",
+              "recline",
+              "usb_c"
+            ]
+          },
+          {
+            "row": 5,
+            "col": 1,
+            "type": "seat",
+            "seatNumber": 6,
+            "position": "window",
+            "extraLegroom": false,
+            "disabled": false,
+            "seatFeatures": [
+              "heating",
+              "recline",
+              "usb_c"
+            ]
+          },
+          {
+            "row": 5,
+            "col": 2,
+            "type": "seat",
+            "seatNumber": 7,
+            "position": "aisle",
+            "extraLegroom": false,
+            "disabled": false,
+            "seatFeatures": [
+              "heating",
+              "recline",
+              "usb_c"
+            ]
+          },
+          {
+            "row": 5,
+            "col": 3,
+            "type": "seat",
+            "seatNumber": 8,
+            "position": "window",
+            "extraLegroom": false,
+            "disabled": false,
+            "seatFeatures": [
+              "heating",
+              "recline",
+              "usb_c"
+            ]
+          },
+          {
+            "row": 6,
+            "col": 1,
+            "type": "luggage",
+            "label": "Багаж"
+          },
+          {
+            "row": 6,
+            "col": 2,
+            "type": "luggage",
+            "label": "Багаж"
+          },
+          {
+            "row": 6,
+            "col": 3,
+            "type": "luggage",
+            "label": "Багаж"
+          }
+        ]
+      }
+    },
+    {
+      "id": "trip-master-lviv-warsaw-1",
+      "routeId": "route-lviv-warsaw-minibus",
+      "driverId": "user-driver-1",
+      "vehicleType": "minibus_8plus1",
+      "busModel": "Renault Master L3H2 Comfort (8+1)",
+      "busPlate": "BC 5412 EX",
+      "amenities": [
+        "wifi",
+        "ac",
+        "usb",
+        "luggage",
+        "table"
+      ],
+      "departureTime": "2026-12-12T21:00:00.000Z",
+      "status": "scheduled",
+      "currentStopIndex": 0,
+      "seatLayout": {
+        "rows": 5,
+        "cols": 3,
+        "cabinTheme": "comfort_blue",
+        "seatStyle": "vip_captain",
+        "seatColor": "obsidian",
+        "seatFeatures": [
+          "heating",
+          "footrest",
+          "recline",
+          "usb_c"
+        ],
+        "cells": [
+          {
+            "row": 1,
+            "col": 1,
+            "type": "driver",
+            "label": "Водій"
+          },
+          {
+            "row": 1,
+            "col": 2,
+            "type": "seat",
+            "seatNumber": 1,
+            "position": "aisle",
+            "extraLegroom": false,
+            "disabled": false,
+            "seatFeatures": [
+              "heating",
+              "recline",
+              "usb_c"
+            ]
+          },
+          {
+            "row": 1,
+            "col": 3,
+            "type": "seat",
+            "seatNumber": 2,
+            "position": "window",
+            "extraLegroom": true,
+            "disabled": false,
+            "seatFeatures": [
+              "heating",
+              "massage",
+              "footrest",
+              "recline",
+              "usb_c"
+            ]
+          },
+          {
+            "row": 2,
+            "col": 1,
+            "type": "seat",
+            "seatNumber": 3,
+            "position": "window",
+            "extraLegroom": true,
+            "disabled": false,
+            "seatFeatures": [
+              "heating",
+              "massage",
+              "footrest",
+              "recline",
+              "usb_c"
+            ]
+          },
+          {
+            "row": 2,
+            "col": 2,
+            "type": "table",
+            "label": "Столик"
+          },
+          {
+            "row": 2,
+            "col": 3,
+            "type": "door",
+            "label": "Зсувні двері"
+          },
+          {
+            "row": 3,
+            "col": 1,
+            "type": "seat",
+            "seatNumber": 4,
+            "position": "window",
+            "extraLegroom": false,
+            "disabled": false,
+            "seatFeatures": [
+              "heating",
+              "massage",
+              "footrest",
+              "recline",
+              "usb_c"
+            ]
+          },
+          {
+            "row": 3,
+            "col": 2,
+            "type": "aisle",
+            "label": "Прохід"
+          },
+          {
+            "row": 3,
+            "col": 3,
+            "type": "seat",
+            "seatNumber": 5,
+            "position": "window",
+            "extraLegroom": false,
+            "disabled": false,
+            "seatFeatures": [
+              "heating",
+              "massage",
+              "footrest",
+              "recline",
+              "usb_c"
+            ]
+          },
+          {
+            "row": 4,
+            "col": 1,
+            "type": "seat",
+            "seatNumber": 6,
+            "position": "window",
+            "extraLegroom": false,
+            "disabled": false,
+            "seatFeatures": [
+              "heating",
+              "recline",
+              "usb_c"
+            ]
+          },
+          {
+            "row": 4,
+            "col": 2,
+            "type": "seat",
+            "seatNumber": 7,
+            "position": "aisle",
+            "extraLegroom": false,
+            "disabled": false,
+            "seatFeatures": [
+              "heating",
+              "recline",
+              "usb_c"
+            ]
+          },
+          {
+            "row": 4,
+            "col": 3,
+            "type": "seat",
+            "seatNumber": 8,
+            "position": "window",
+            "extraLegroom": false,
+            "disabled": false,
+            "seatFeatures": [
+              "heating",
+              "recline",
+              "usb_c"
+            ]
+          },
+          {
+            "row": 5,
+            "col": 1,
+            "type": "luggage",
+            "label": "Багаж"
+          },
+          {
+            "row": 5,
+            "col": 2,
+            "type": "luggage",
+            "label": "Багаж"
+          },
+          {
+            "row": 5,
+            "col": 3,
+            "type": "luggage",
+            "label": "Багаж"
+          }
+        ]
+      }
+    },
+    {
+      "id": "trip-lviv-vienna-1",
+      "routeId": "route-lviv-vienna",
+      "driverId": "user-driver-2",
+      "vehicleType": "coach",
+      "busModel": "Mercedes-Benz Tourismo RHD",
+      "busPlate": "BC 4519 MT",
+      "amenities": [
+        "wifi",
+        "ac",
+        "usb",
+        "reclining",
+        "luggage"
+      ],
+      "departureTime": "2026-12-12T22:00:00.000Z",
+      "status": "scheduled",
+      "currentStopIndex": 0,
+      "seatLayout": {
+        "rows": 9,
+        "cols": 5,
+        "cabinTheme": "comfort_blue",
+        "seatStyle": "standard",
+        "seatColor": "navy",
+        "seatFeatures": [
+          "recline",
+          "usb_c"
+        ],
+        "cells": [
+          {
+            "row": 1,
+            "col": 1,
+            "type": "seat",
+            "seatNumber": 1,
+            "position": "window",
+            "extraLegroom": true,
+            "disabled": false
+          },
+          {
+            "row": 1,
+            "col": 2,
+            "type": "seat",
+            "seatNumber": 2,
+            "position": "aisle",
+            "extraLegroom": true,
+            "disabled": false
+          },
+          {
+            "row": 1,
+            "col": 3,
+            "type": "aisle",
+            "label": "Прохід"
+          },
+          {
+            "row": 1,
+            "col": 4,
+            "type": "seat",
+            "seatNumber": 3,
+            "position": "aisle",
+            "extraLegroom": true,
+            "disabled": false
+          },
+          {
+            "row": 1,
+            "col": 5,
+            "type": "door",
+            "label": "Вхід"
+          },
+          {
+            "row": 2,
+            "col": 1,
+            "type": "seat",
+            "seatNumber": 4,
+            "position": "window",
+            "extraLegroom": false,
+            "disabled": false
+          },
+          {
+            "row": 2,
+            "col": 2,
+            "type": "seat",
+            "seatNumber": 5,
+            "position": "aisle",
+            "extraLegroom": false,
+            "disabled": false
+          },
+          {
+            "row": 2,
+            "col": 3,
+            "type": "aisle",
+            "label": "Прохід"
+          },
+          {
+            "row": 2,
+            "col": 4,
+            "type": "seat",
+            "seatNumber": 6,
+            "position": "aisle",
+            "extraLegroom": false,
+            "disabled": false
+          },
+          {
+            "row": 2,
+            "col": 5,
+            "type": "seat",
+            "seatNumber": 7,
+            "position": "window",
+            "extraLegroom": false,
+            "disabled": false
+          },
+          {
+            "row": 3,
+            "col": 1,
+            "type": "seat",
+            "seatNumber": 8,
+            "position": "window",
+            "extraLegroom": false,
+            "disabled": false
+          },
+          {
+            "row": 3,
+            "col": 2,
+            "type": "seat",
+            "seatNumber": 9,
+            "position": "aisle",
+            "extraLegroom": false,
+            "disabled": true,
+            "disabledReason": "Пошкоджений ремінь безпеки — на ремонті"
+          },
+          {
+            "row": 3,
+            "col": 3,
+            "type": "aisle",
+            "label": "Прохід"
+          },
+          {
+            "row": 3,
+            "col": 4,
+            "type": "seat",
+            "seatNumber": 10,
+            "position": "aisle",
+            "extraLegroom": false,
+            "disabled": false
+          },
+          {
+            "row": 3,
+            "col": 5,
+            "type": "seat",
+            "seatNumber": 11,
+            "position": "window",
+            "extraLegroom": false,
+            "disabled": false
+          },
+          {
+            "row": 4,
+            "col": 1,
+            "type": "seat",
+            "seatNumber": 12,
+            "position": "window",
+            "extraLegroom": false,
+            "disabled": false
+          },
+          {
+            "row": 4,
+            "col": 2,
+            "type": "seat",
+            "seatNumber": 13,
+            "position": "aisle",
+            "extraLegroom": false,
+            "disabled": false
+          },
+          {
+            "row": 4,
+            "col": 3,
+            "type": "aisle",
+            "label": "Прохід"
+          },
+          {
+            "row": 4,
+            "col": 4,
+            "type": "table",
+            "label": "Столик"
+          },
+          {
+            "row": 4,
+            "col": 5,
+            "type": "table",
+            "label": "Столик"
+          },
+          {
+            "row": 5,
+            "col": 1,
+            "type": "seat",
+            "seatNumber": 14,
+            "position": "window",
+            "extraLegroom": true,
+            "disabled": false
+          },
+          {
+            "row": 5,
+            "col": 2,
+            "type": "seat",
+            "seatNumber": 15,
+            "position": "aisle",
+            "extraLegroom": true,
+            "disabled": false
+          },
+          {
+            "row": 5,
+            "col": 3,
+            "type": "aisle",
+            "label": "Прохід"
+          },
+          {
+            "row": 5,
+            "col": 4,
+            "type": "seat",
+            "seatNumber": 16,
+            "position": "aisle",
+            "extraLegroom": true,
+            "disabled": false
+          },
+          {
+            "row": 5,
+            "col": 5,
+            "type": "wc",
+            "label": "WC"
+          },
+          {
+            "row": 6,
+            "col": 1,
+            "type": "seat",
+            "seatNumber": 17,
+            "position": "window",
+            "extraLegroom": false,
+            "disabled": false
+          },
+          {
+            "row": 6,
+            "col": 2,
+            "type": "seat",
+            "seatNumber": 18,
+            "position": "aisle",
+            "extraLegroom": false,
+            "disabled": false
+          },
+          {
+            "row": 6,
+            "col": 3,
+            "type": "aisle",
+            "label": "Прохід"
+          },
+          {
+            "row": 6,
+            "col": 4,
+            "type": "seat",
+            "seatNumber": 19,
+            "position": "aisle",
+            "extraLegroom": false,
+            "disabled": false
+          },
+          {
+            "row": 6,
+            "col": 5,
+            "type": "seat",
+            "seatNumber": 20,
+            "position": "window",
+            "extraLegroom": false,
+            "disabled": false
+          },
+          {
+            "row": 7,
+            "col": 1,
+            "type": "seat",
+            "seatNumber": 21,
+            "position": "window",
+            "extraLegroom": false,
+            "disabled": false
+          },
+          {
+            "row": 7,
+            "col": 2,
+            "type": "seat",
+            "seatNumber": 22,
+            "position": "aisle",
+            "extraLegroom": false,
+            "disabled": false
+          },
+          {
+            "row": 7,
+            "col": 3,
+            "type": "aisle",
+            "label": "Прохід"
+          },
+          {
+            "row": 7,
+            "col": 4,
+            "type": "seat",
+            "seatNumber": 23,
+            "position": "aisle",
+            "extraLegroom": false,
+            "disabled": false
+          },
+          {
+            "row": 7,
+            "col": 5,
+            "type": "seat",
+            "seatNumber": 24,
+            "position": "window",
+            "extraLegroom": false,
+            "disabled": false
+          },
+          {
+            "row": 8,
+            "col": 1,
+            "type": "seat",
+            "seatNumber": 25,
+            "position": "window",
+            "extraLegroom": false,
+            "disabled": false
+          },
+          {
+            "row": 8,
+            "col": 2,
+            "type": "seat",
+            "seatNumber": 26,
+            "position": "aisle",
+            "extraLegroom": false,
+            "disabled": false
+          },
+          {
+            "row": 8,
+            "col": 3,
+            "type": "aisle",
+            "label": "Прохід"
+          },
+          {
+            "row": 8,
+            "col": 4,
+            "type": "seat",
+            "seatNumber": 27,
+            "position": "aisle",
+            "extraLegroom": false,
+            "disabled": false
+          },
+          {
+            "row": 8,
+            "col": 5,
+            "type": "seat",
+            "seatNumber": 28,
+            "position": "window",
+            "extraLegroom": false,
+            "disabled": false
+          },
+          {
+            "row": 9,
+            "col": 1,
+            "type": "seat",
+            "seatNumber": 29,
+            "position": "window",
+            "extraLegroom": false,
+            "disabled": false
+          },
+          {
+            "row": 9,
+            "col": 2,
+            "type": "seat",
+            "seatNumber": 30,
+            "position": "aisle",
+            "extraLegroom": false,
+            "disabled": false
+          },
+          {
+            "row": 9,
+            "col": 3,
+            "type": "aisle",
+            "label": "Прохід"
+          },
+          {
+            "row": 9,
+            "col": 4,
+            "type": "luggage",
+            "label": "Багаж"
+          },
+          {
+            "row": 9,
+            "col": 5,
+            "type": "luggage",
+            "label": "Багаж"
+          }
+        ]
+      }
+    },
+    {
+      "id": "trip-odesa-sofia-1",
+      "routeId": "route-odesa-sofia",
+      "driverId": "user-driver-1",
+      "vehicleType": "coach",
+      "busModel": "Neoplan Skyliner",
+      "busPlate": "BH 9021 OP",
+      "amenities": [
+        "wifi",
+        "ac",
+        "reclining",
+        "luggage",
+        "table"
+      ],
+      "departureTime": "2026-12-13T16:00:00.000Z",
+      "status": "scheduled",
+      "currentStopIndex": 0,
+      "seatLayout": {
+        "rows": 8,
+        "cols": 5,
+        "cabinTheme": "classic",
+        "seatStyle": "standard",
+        "seatColor": "navy",
+        "seatFeatures": [
+          "recline",
+          "usb_c"
+        ],
+        "cells": [
+          {
+            "row": 1,
+            "col": 1,
+            "type": "seat",
+            "seatNumber": 1,
+            "position": "window",
+            "extraLegroom": true,
+            "disabled": false
+          },
+          {
+            "row": 1,
+            "col": 2,
+            "type": "seat",
+            "seatNumber": 2,
+            "position": "aisle",
+            "extraLegroom": true,
+            "disabled": false
+          },
+          {
+            "row": 1,
+            "col": 3,
+            "type": "aisle",
+            "label": "Прохід"
+          },
+          {
+            "row": 1,
+            "col": 4,
+            "type": "seat",
+            "seatNumber": 3,
+            "position": "aisle",
+            "extraLegroom": true,
+            "disabled": false
+          },
+          {
+            "row": 1,
+            "col": 5,
+            "type": "door",
+            "label": "Вхід"
+          },
+          {
+            "row": 2,
+            "col": 1,
+            "type": "seat",
+            "seatNumber": 4,
+            "position": "window",
+            "extraLegroom": false,
+            "disabled": false
+          },
+          {
+            "row": 2,
+            "col": 2,
+            "type": "seat",
+            "seatNumber": 5,
+            "position": "aisle",
+            "extraLegroom": false,
+            "disabled": false
+          },
+          {
+            "row": 2,
+            "col": 3,
+            "type": "aisle",
+            "label": "Прохід"
+          },
+          {
+            "row": 2,
+            "col": 4,
+            "type": "seat",
+            "seatNumber": 6,
+            "position": "aisle",
+            "extraLegroom": false,
+            "disabled": false
+          },
+          {
+            "row": 2,
+            "col": 5,
+            "type": "seat",
+            "seatNumber": 7,
+            "position": "window",
+            "extraLegroom": false,
+            "disabled": false
+          },
+          {
+            "row": 3,
+            "col": 1,
+            "type": "seat",
+            "seatNumber": 8,
+            "position": "window",
+            "extraLegroom": false,
+            "disabled": false
+          },
+          {
+            "row": 3,
+            "col": 2,
+            "type": "seat",
+            "seatNumber": 9,
+            "position": "aisle",
+            "extraLegroom": false,
+            "disabled": false
+          },
+          {
+            "row": 3,
+            "col": 3,
+            "type": "aisle",
+            "label": "Прохід"
+          },
+          {
+            "row": 3,
+            "col": 4,
+            "type": "seat",
+            "seatNumber": 10,
+            "position": "aisle",
+            "extraLegroom": false,
+            "disabled": false
+          },
+          {
+            "row": 3,
+            "col": 5,
+            "type": "seat",
+            "seatNumber": 11,
+            "position": "window",
+            "extraLegroom": false,
+            "disabled": false
+          },
+          {
+            "row": 4,
+            "col": 1,
+            "type": "seat",
+            "seatNumber": 12,
+            "position": "window",
+            "extraLegroom": false,
+            "disabled": false
+          },
+          {
+            "row": 4,
+            "col": 2,
+            "type": "seat",
+            "seatNumber": 13,
+            "position": "aisle",
+            "extraLegroom": false,
+            "disabled": false
+          },
+          {
+            "row": 4,
+            "col": 3,
+            "type": "aisle",
+            "label": "Прохід"
+          },
+          {
+            "row": 4,
+            "col": 4,
+            "type": "table",
+            "label": "Столик"
+          },
+          {
+            "row": 4,
+            "col": 5,
+            "type": "table",
+            "label": "Столик"
+          },
+          {
+            "row": 5,
+            "col": 1,
+            "type": "seat",
+            "seatNumber": 14,
+            "position": "window",
+            "extraLegroom": true,
+            "disabled": false
+          },
+          {
+            "row": 5,
+            "col": 2,
+            "type": "seat",
+            "seatNumber": 15,
+            "position": "aisle",
+            "extraLegroom": true,
+            "disabled": false
+          },
+          {
+            "row": 5,
+            "col": 3,
+            "type": "aisle",
+            "label": "Прохід"
+          },
+          {
+            "row": 5,
+            "col": 4,
+            "type": "seat",
+            "seatNumber": 16,
+            "position": "aisle",
+            "extraLegroom": true,
+            "disabled": false
+          },
+          {
+            "row": 5,
+            "col": 5,
+            "type": "wc",
+            "label": "WC"
+          },
+          {
+            "row": 6,
+            "col": 1,
+            "type": "seat",
+            "seatNumber": 17,
+            "position": "window",
+            "extraLegroom": false,
+            "disabled": false
+          },
+          {
+            "row": 6,
+            "col": 2,
+            "type": "seat",
+            "seatNumber": 18,
+            "position": "aisle",
+            "extraLegroom": false,
+            "disabled": false
+          },
+          {
+            "row": 6,
+            "col": 3,
+            "type": "aisle",
+            "label": "Прохід"
+          },
+          {
+            "row": 6,
+            "col": 4,
+            "type": "seat",
+            "seatNumber": 19,
+            "position": "aisle",
+            "extraLegroom": false,
+            "disabled": false
+          },
+          {
+            "row": 6,
+            "col": 5,
+            "type": "seat",
+            "seatNumber": 20,
+            "position": "window",
+            "extraLegroom": false,
+            "disabled": false
+          },
+          {
+            "row": 7,
+            "col": 1,
+            "type": "seat",
+            "seatNumber": 21,
+            "position": "window",
+            "extraLegroom": false,
+            "disabled": false
+          },
+          {
+            "row": 7,
+            "col": 2,
+            "type": "seat",
+            "seatNumber": 22,
+            "position": "aisle",
+            "extraLegroom": false,
+            "disabled": false
+          },
+          {
+            "row": 7,
+            "col": 3,
+            "type": "aisle",
+            "label": "Прохід"
+          },
+          {
+            "row": 7,
+            "col": 4,
+            "type": "seat",
+            "seatNumber": 23,
+            "position": "aisle",
+            "extraLegroom": false,
+            "disabled": false
+          },
+          {
+            "row": 7,
+            "col": 5,
+            "type": "seat",
+            "seatNumber": 24,
+            "position": "window",
+            "extraLegroom": false,
+            "disabled": false
+          },
+          {
+            "row": 8,
+            "col": 1,
+            "type": "seat",
+            "seatNumber": 25,
+            "position": "window",
+            "extraLegroom": false,
+            "disabled": false
+          },
+          {
+            "row": 8,
+            "col": 2,
+            "type": "seat",
+            "seatNumber": 26,
+            "position": "aisle",
+            "extraLegroom": false,
+            "disabled": false
+          },
+          {
+            "row": 8,
+            "col": 3,
+            "type": "aisle",
+            "label": "Прохід"
+          },
+          {
+            "row": 8,
+            "col": 4,
+            "type": "luggage",
+            "label": "Багаж"
+          },
+          {
+            "row": 8,
+            "col": 5,
+            "type": "luggage",
+            "label": "Багаж"
+          }
+        ]
+      }
+    },
+    {
+      "id": "trip-kyiv-berlin-2",
+      "routeId": "route-kyiv-berlin",
+      "driverId": "user-driver-2",
+      "vehicleType": "coach",
+      "busModel": "MAN Lion’s Coach L",
+      "busPlate": "AA 3108 EH",
+      "amenities": [
+        "wifi",
+        "ac",
+        "usb",
+        "reclining",
+        "luggage"
+      ],
+      "departureTime": "2026-12-13T20:00:00.000Z",
+      "status": "scheduled",
+      "currentStopIndex": 0,
+      "seatLayout": {
+        "rows": 10,
+        "cols": 5,
+        "cabinTheme": "classic",
+        "seatStyle": "standard",
+        "seatColor": "navy",
+        "seatFeatures": [
+          "recline",
+          "usb_c"
+        ],
+        "cells": [
+          {
+            "row": 1,
+            "col": 1,
+            "type": "seat",
+            "seatNumber": 1,
+            "position": "window",
+            "extraLegroom": true,
+            "disabled": false
+          },
+          {
+            "row": 1,
+            "col": 2,
+            "type": "seat",
+            "seatNumber": 2,
+            "position": "aisle",
+            "extraLegroom": true,
+            "disabled": false
+          },
+          {
+            "row": 1,
+            "col": 3,
+            "type": "aisle",
+            "label": "Прохід"
+          },
+          {
+            "row": 1,
+            "col": 4,
+            "type": "seat",
+            "seatNumber": 3,
+            "position": "aisle",
+            "extraLegroom": true,
+            "disabled": false
+          },
+          {
+            "row": 1,
+            "col": 5,
+            "type": "door",
+            "label": "Вхід"
+          },
+          {
+            "row": 2,
+            "col": 1,
+            "type": "seat",
+            "seatNumber": 4,
+            "position": "window",
+            "extraLegroom": false,
+            "disabled": false
+          },
+          {
+            "row": 2,
+            "col": 2,
+            "type": "seat",
+            "seatNumber": 5,
+            "position": "aisle",
+            "extraLegroom": false,
+            "disabled": false
+          },
+          {
+            "row": 2,
+            "col": 3,
+            "type": "aisle",
+            "label": "Прохід"
+          },
+          {
+            "row": 2,
+            "col": 4,
+            "type": "seat",
+            "seatNumber": 6,
+            "position": "aisle",
+            "extraLegroom": false,
+            "disabled": false
+          },
+          {
+            "row": 2,
+            "col": 5,
+            "type": "seat",
+            "seatNumber": 7,
+            "position": "window",
+            "extraLegroom": false,
+            "disabled": false
+          },
+          {
+            "row": 3,
+            "col": 1,
+            "type": "seat",
+            "seatNumber": 8,
+            "position": "window",
+            "extraLegroom": false,
+            "disabled": false
+          },
+          {
+            "row": 3,
+            "col": 2,
+            "type": "seat",
+            "seatNumber": 9,
+            "position": "aisle",
+            "extraLegroom": false,
+            "disabled": false
+          },
+          {
+            "row": 3,
+            "col": 3,
+            "type": "aisle",
+            "label": "Прохід"
+          },
+          {
+            "row": 3,
+            "col": 4,
+            "type": "seat",
+            "seatNumber": 10,
+            "position": "aisle",
+            "extraLegroom": false,
+            "disabled": false
+          },
+          {
+            "row": 3,
+            "col": 5,
+            "type": "seat",
+            "seatNumber": 11,
+            "position": "window",
+            "extraLegroom": false,
+            "disabled": false
+          },
+          {
+            "row": 4,
+            "col": 1,
+            "type": "seat",
+            "seatNumber": 12,
+            "position": "window",
+            "extraLegroom": false,
+            "disabled": false
+          },
+          {
+            "row": 4,
+            "col": 2,
+            "type": "seat",
+            "seatNumber": 13,
+            "position": "aisle",
+            "extraLegroom": false,
+            "disabled": false
+          },
+          {
+            "row": 4,
+            "col": 3,
+            "type": "aisle",
+            "label": "Прохід"
+          },
+          {
+            "row": 4,
+            "col": 4,
+            "type": "seat",
+            "seatNumber": 14,
+            "position": "aisle",
+            "extraLegroom": false,
+            "disabled": false
+          },
+          {
+            "row": 4,
+            "col": 5,
+            "type": "seat",
+            "seatNumber": 15,
+            "position": "window",
+            "extraLegroom": false,
+            "disabled": false
+          },
+          {
+            "row": 5,
+            "col": 1,
+            "type": "seat",
+            "seatNumber": 16,
+            "position": "window",
+            "extraLegroom": false,
+            "disabled": false
+          },
+          {
+            "row": 5,
+            "col": 2,
+            "type": "seat",
+            "seatNumber": 17,
+            "position": "aisle",
+            "extraLegroom": false,
+            "disabled": false
+          },
+          {
+            "row": 5,
+            "col": 3,
+            "type": "aisle",
+            "label": "Прохід"
+          },
+          {
+            "row": 5,
+            "col": 4,
+            "type": "table",
+            "label": "Столик"
+          },
+          {
+            "row": 5,
+            "col": 5,
+            "type": "table",
+            "label": "Столик"
+          },
+          {
+            "row": 6,
+            "col": 1,
+            "type": "seat",
+            "seatNumber": 18,
+            "position": "window",
+            "extraLegroom": true,
+            "disabled": false
+          },
+          {
+            "row": 6,
+            "col": 2,
+            "type": "seat",
+            "seatNumber": 19,
+            "position": "aisle",
+            "extraLegroom": true,
+            "disabled": false
+          },
+          {
+            "row": 6,
+            "col": 3,
+            "type": "aisle",
+            "label": "Прохід"
+          },
+          {
+            "row": 6,
+            "col": 4,
+            "type": "seat",
+            "seatNumber": 20,
+            "position": "aisle",
+            "extraLegroom": true,
+            "disabled": false
+          },
+          {
+            "row": 6,
+            "col": 5,
+            "type": "wc",
+            "label": "WC"
+          },
+          {
+            "row": 7,
+            "col": 1,
+            "type": "seat",
+            "seatNumber": 21,
+            "position": "window",
+            "extraLegroom": false,
+            "disabled": false
+          },
+          {
+            "row": 7,
+            "col": 2,
+            "type": "seat",
+            "seatNumber": 22,
+            "position": "aisle",
+            "extraLegroom": false,
+            "disabled": false
+          },
+          {
+            "row": 7,
+            "col": 3,
+            "type": "aisle",
+            "label": "Прохід"
+          },
+          {
+            "row": 7,
+            "col": 4,
+            "type": "seat",
+            "seatNumber": 23,
+            "position": "aisle",
+            "extraLegroom": false,
+            "disabled": false
+          },
+          {
+            "row": 7,
+            "col": 5,
+            "type": "seat",
+            "seatNumber": 24,
+            "position": "window",
+            "extraLegroom": false,
+            "disabled": false
+          },
+          {
+            "row": 8,
+            "col": 1,
+            "type": "seat",
+            "seatNumber": 25,
+            "position": "window",
+            "extraLegroom": false,
+            "disabled": false
+          },
+          {
+            "row": 8,
+            "col": 2,
+            "type": "seat",
+            "seatNumber": 26,
+            "position": "aisle",
+            "extraLegroom": false,
+            "disabled": false
+          },
+          {
+            "row": 8,
+            "col": 3,
+            "type": "aisle",
+            "label": "Прохід"
+          },
+          {
+            "row": 8,
+            "col": 4,
+            "type": "seat",
+            "seatNumber": 27,
+            "position": "aisle",
+            "extraLegroom": false,
+            "disabled": false
+          },
+          {
+            "row": 8,
+            "col": 5,
+            "type": "seat",
+            "seatNumber": 28,
+            "position": "window",
+            "extraLegroom": false,
+            "disabled": false
+          },
+          {
+            "row": 9,
+            "col": 1,
+            "type": "seat",
+            "seatNumber": 29,
+            "position": "window",
+            "extraLegroom": false,
+            "disabled": false
+          },
+          {
+            "row": 9,
+            "col": 2,
+            "type": "seat",
+            "seatNumber": 30,
+            "position": "aisle",
+            "extraLegroom": false,
+            "disabled": false
+          },
+          {
+            "row": 9,
+            "col": 3,
+            "type": "aisle",
+            "label": "Прохід"
+          },
+          {
+            "row": 9,
+            "col": 4,
+            "type": "seat",
+            "seatNumber": 31,
+            "position": "aisle",
+            "extraLegroom": false,
+            "disabled": false
+          },
+          {
+            "row": 9,
+            "col": 5,
+            "type": "seat",
+            "seatNumber": 32,
+            "position": "window",
+            "extraLegroom": false,
+            "disabled": false
+          },
+          {
+            "row": 10,
+            "col": 1,
+            "type": "seat",
+            "seatNumber": 33,
+            "position": "window",
+            "extraLegroom": false,
+            "disabled": false
+          },
+          {
+            "row": 10,
+            "col": 2,
+            "type": "seat",
+            "seatNumber": 34,
+            "position": "aisle",
+            "extraLegroom": false,
+            "disabled": false
+          },
+          {
+            "row": 10,
+            "col": 3,
+            "type": "aisle",
+            "label": "Прохід"
+          },
+          {
+            "row": 10,
+            "col": 4,
+            "type": "luggage",
+            "label": "Багаж"
+          },
+          {
+            "row": 10,
+            "col": 5,
+            "type": "luggage",
+            "label": "Багаж"
+          }
+        ]
+      }
+    }
+  ],
+  "tickets": [
+    {
+      "id": "ticket-101",
+      "bookingCode": "INT-10482",
+      "tripId": "trip-kyiv-berlin-1",
+      "userId": "user-passenger-1",
+      "passengerName": "Олена Коваленко",
+      "passengerDocument": "FE452910",
+      "seatNumber": 1,
+      "fromIndex": 0,
+      "toIndex": 2,
+      "fromCity": "Київ",
+      "toCity": "Варшава",
+      "price": 50,
+      "currency": "EUR",
+      "status": "boarded",
+      "createdAt": "2026-12-11T14:00:00.000Z",
+      "boardedAt": "2026-12-12T13:00:00.000Z"
+    },
+    {
+      "id": "ticket-102",
+      "bookingCode": "INT-20914",
+      "tripId": "trip-kyiv-berlin-1",
+      "userId": "user-passenger-2",
+      "passengerName": "Андрій Мельник",
+      "passengerDocument": "FP881034",
+      "seatNumber": 1,
+      "fromIndex": 2,
+      "toIndex": 4,
+      "fromCity": "Варшава",
+      "toCity": "Берлін",
+      "price": 45,
+      "currency": "EUR",
+      "status": "confirmed",
+      "createdAt": "2026-12-11T18:00:00.000Z"
+    },
+    {
+      "id": "ticket-103",
+      "bookingCode": "INT-31507",
+      "tripId": "trip-kyiv-berlin-1",
+      "userId": "user-passenger-2",
+      "passengerName": "Марія Сидоренко",
+      "passengerDocument": "FN774120",
+      "seatNumber": 2,
+      "fromIndex": 0,
+      "toIndex": 2,
+      "fromCity": "Київ",
+      "toCity": "Варшава",
+      "price": 50,
+      "currency": "EUR",
+      "status": "confirmed",
+      "createdAt": "2026-12-11T20:00:00.000Z"
+    },
+    {
+      "id": "ticket-104",
+      "bookingCode": "INT-41982",
+      "tripId": "trip-kyiv-berlin-1",
+      "userId": "user-passenger-1",
+      "passengerName": "Дмитро Поліщук",
+      "passengerDocument": "FA339012",
+      "seatNumber": 3,
+      "fromIndex": 2,
+      "toIndex": 4,
+      "fromCity": "Варшава",
+      "toCity": "Берлін",
+      "price": 45,
+      "currency": "EUR",
+      "status": "confirmed",
+      "createdAt": "2026-12-11T22:00:00.000Z"
+    },
+    {
+      "id": "ticket-105",
+      "bookingCode": "INT-52841",
+      "tripId": "trip-kyiv-berlin-1",
+      "userId": "user-passenger-2",
+      "passengerName": "Наталія Шевчук",
+      "passengerDocument": "FK612398",
+      "seatNumber": 5,
+      "fromIndex": 0,
+      "toIndex": 4,
+      "fromCity": "Київ",
+      "toCity": "Берлін",
+      "price": 95,
+      "currency": "EUR",
+      "status": "confirmed",
+      "createdAt": "2026-12-11T23:00:00.000Z"
+    },
+    {
+      "id": "ticket-106",
+      "bookingCode": "INT-63490",
+      "tripId": "trip-kyiv-berlin-1",
+      "userId": "user-passenger-1",
+      "passengerName": "Тарас Гнатюк",
+      "passengerDocument": "FB902341",
+      "seatNumber": 6,
+      "fromIndex": 1,
+      "toIndex": 3,
+      "fromCity": "Львів",
+      "toCity": "Познань",
+      "price": 50,
+      "currency": "EUR",
+      "status": "confirmed",
+      "createdAt": "2026-12-12T02:00:00.000Z"
+    },
+    {
+      "id": "ticket-107",
+      "bookingCode": "INT-74115",
+      "tripId": "trip-kyiv-berlin-1",
+      "userId": "user-passenger-1",
+      "passengerName": "Олена Коваленко",
+      "passengerDocument": "FE452910",
+      "seatNumber": 7,
+      "fromIndex": 0,
+      "toIndex": 1,
+      "fromCity": "Київ",
+      "toCity": "Львів",
+      "price": 20,
+      "currency": "EUR",
+      "status": "confirmed",
+      "createdAt": "2026-12-12T04:00:00.000Z"
+    },
+    {
+      "id": "ticket-108",
+      "bookingCode": "INT-80231",
+      "tripId": "trip-kyiv-berlin-1",
+      "userId": "user-passenger-2",
+      "passengerName": "Максим Лисенко",
+      "passengerDocument": "FC118294",
+      "seatNumber": 10,
+      "fromIndex": 0,
+      "toIndex": 3,
+      "fromCity": "Київ",
+      "toCity": "Познань",
+      "price": 70,
+      "currency": "EUR",
+      "status": "cancelled",
+      "createdAt": "2026-12-11T16:00:00.000Z",
+      "cancelledAt": "2026-12-12T08:00:00.000Z"
+    },
+    {
+      "id": "ticket-401",
+      "bookingCode": "INT-44108",
+      "tripId": "trip-sprinter-lviv-krakow-1",
+      "userId": "user-passenger-1",
+      "passengerName": "Олена Коваленко",
+      "passengerDocument": "FE452910",
+      "seatNumber": 2,
+      "fromIndex": 0,
+      "toIndex": 2,
+      "fromCity": "Львів",
+      "toCity": "Жешув",
+      "price": 28,
+      "currency": "EUR",
+      "status": "confirmed",
+      "createdAt": "2026-12-12T06:00:00.000Z"
+    },
+    {
+      "id": "ticket-402",
+      "bookingCode": "INT-44912",
+      "tripId": "trip-sprinter-lviv-krakow-1",
+      "userId": "user-passenger-2",
+      "passengerName": "Андрій Мельник",
+      "passengerDocument": "FP881034",
+      "seatNumber": 1,
+      "fromIndex": 0,
+      "toIndex": 3,
+      "fromCity": "Львів",
+      "toCity": "Краків",
+      "price": 42,
+      "currency": "EUR",
+      "status": "confirmed",
+      "createdAt": "2026-12-12T07:00:00.000Z"
+    },
+    {
+      "id": "ticket-501",
+      "bookingCode": "INT-55201",
+      "tripId": "trip-master-lviv-warsaw-1",
+      "userId": "user-passenger-2",
+      "passengerName": "Іван Дорошенко",
+      "passengerDocument": "FG710294",
+      "seatNumber": 3,
+      "fromIndex": 0,
+      "toIndex": 1,
+      "fromCity": "Львів",
+      "toCity": "Люблін",
+      "price": 26,
+      "currency": "EUR",
+      "status": "confirmed",
+      "createdAt": "2026-12-12T08:00:00.000Z"
+    },
+    {
+      "id": "ticket-201",
+      "bookingCode": "INT-91340",
+      "tripId": "trip-lviv-vienna-1",
+      "userId": "user-passenger-1",
+      "passengerName": "Олена Коваленко",
+      "passengerDocument": "FE452910",
+      "seatNumber": 1,
+      "fromIndex": 0,
+      "toIndex": 2,
+      "fromCity": "Львів",
+      "toCity": "Острава",
+      "price": 40,
+      "currency": "EUR",
+      "status": "confirmed",
+      "createdAt": "2026-12-12T00:00:00.000Z"
+    },
+    {
+      "id": "ticket-202",
+      "bookingCode": "INT-92784",
+      "tripId": "trip-lviv-vienna-1",
+      "userId": "user-passenger-2",
+      "passengerName": "Андрій Мельник",
+      "passengerDocument": "FP881034",
+      "seatNumber": 1,
+      "fromIndex": 2,
+      "toIndex": 4,
+      "fromCity": "Острава",
+      "toCity": "Відень",
+      "price": 35,
+      "currency": "EUR",
+      "status": "confirmed",
+      "createdAt": "2026-12-12T03:00:00.000Z"
+    },
+    {
+      "id": "ticket-203",
+      "bookingCode": "INT-94102",
+      "tripId": "trip-lviv-vienna-1",
+      "userId": "user-passenger-2",
+      "passengerName": "Софія Кравець",
+      "passengerDocument": "FD550129",
+      "seatNumber": 4,
+      "fromIndex": 1,
+      "toIndex": 4,
+      "fromCity": "Краків",
+      "toCity": "Відень",
+      "price": 50,
+      "currency": "EUR",
+      "status": "confirmed",
+      "createdAt": "2026-12-12T05:00:00.000Z"
+    },
+    {
+      "id": "ticket-301",
+      "bookingCode": "INT-96518",
+      "tripId": "trip-odesa-sofia-1",
+      "userId": "user-passenger-1",
+      "passengerName": "Ігор Романенко",
+      "passengerDocument": "FH239081",
+      "seatNumber": 2,
+      "fromIndex": 0,
+      "toIndex": 2,
+      "fromCity": "Одеса",
+      "toCity": "Бухарест",
+      "price": 55,
+      "currency": "EUR",
+      "status": "confirmed",
+      "createdAt": "2026-12-12T09:00:00.000Z"
+    }
+  ],
+  "cancellations": [
+    {
+      "id": "cancel-1",
+      "ticketId": "ticket-108",
+      "bookingCode": "INT-80231",
+      "tripId": "trip-kyiv-berlin-1",
+      "userId": "user-passenger-2",
+      "cancelledByUserId": "user-passenger-2",
+      "cancelledByRole": "passenger",
+      "seatNumber": 10,
+      "fromIndex": 0,
+      "toIndex": 3,
+      "reason": "Зміна планів поїздки — перенесення на наступний тиждень",
+      "refundAmount": 70,
+      "currency": "EUR",
+      "cancelledAt": "2026-12-12T08:00:00.000Z"
+    }
+  ],
+  "transfers": [
+    {
+      "id": "transfer-101",
+      "code": "TRF-48210",
+      "userId": "user-passenger-1",
+      "passengerName": "Олена Коваленко",
+      "phone": "+380671234567",
+      "vehicleType": "minibus_8plus1",
+      "vehiclePreset": "Mercedes-Benz Sprinter 8+1 (VIP)",
+      "fromCity": "Львів",
+      "fromAddress": "вул. Городоцька, 128 (підʼїзд 2)",
+      "toCity": "Варшава",
+      "toAddress": "Аеропорт Шопена, Термінал A (виліт)",
+      "departureDate": "2026-12-14",
+      "departureTime": "06:30",
+      "passengersCount": 6,
+      "luggageCount": 6,
+      "childSeat": true,
+      "seatStyle": "futuristic_3d",
+      "seatColor": "cognac",
+      "seatFeatures": [
+        "heating",
+        "massage",
+        "footrest",
+        "usb_c"
+      ],
+      "comment": "Рейс вилітає о 16:40, просимо подати авто за 15 хв.",
+      "estimatedPrice": 345,
+      "currency": "EUR",
+      "status": "pending",
+      "createdAt": "2026-12-12T10:00:00.000Z"
+    },
+    {
+      "id": "transfer-102",
+      "code": "TRF-51904",
+      "userId": "user-passenger-2",
+      "passengerName": "Андрій Мельник",
+      "phone": "+380509876543",
+      "vehicleType": "minibus_8plus1",
+      "vehiclePreset": "Renault Master 8+1",
+      "fromCity": "Львів",
+      "fromAddress": "пл. Ринок, 14 (готель)",
+      "toCity": "Краків",
+      "toAddress": "ul. Pawia 5 (Galeria Krakowska)",
+      "departureDate": "2026-12-13",
+      "departureTime": "08:00",
+      "passengersCount": 5,
+      "luggageCount": 4,
+      "childSeat": false,
+      "seatStyle": "vip_captain",
+      "seatColor": "obsidian",
+      "seatFeatures": [
+        "heating",
+        "recline",
+        "usb_c"
+      ],
+      "comment": "Бізнес-делегація, потрібен Wi-Fi та столик для ноутбуків.",
+      "estimatedPrice": 280,
+      "currency": "EUR",
+      "status": "assigned",
+      "assignedDriverId": "user-driver-2",
+      "createdAt": "2026-12-12T04:00:00.000Z"
+    }
+  ]
+}

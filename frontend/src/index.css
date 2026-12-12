@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-slate-50 text-slate-900;
+  }
+}
+
+.seat-3d-stage {
+  perspective: 440px;
+}
+
+.seat-3d-shell {
+  transform-style: preserve-3d;
+  transform: rotateX(10deg);
+  transition:
+    transform 220ms cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 220ms ease,
+    filter 220ms ease;
+}
+
+.seat-3d-stage:hover .seat-3d-shell.seat-3d-interactive {
+  transform: translateY(-4px) rotateX(2deg) scale(1.04);
+}
+
+.seat-3d-shell.seat-3d-elevated {
+  transform: translateY(-3px) rotateX(3deg) scale(1.03);
+}
